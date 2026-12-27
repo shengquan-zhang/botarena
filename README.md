@@ -1,5 +1,9 @@
 # BotArena — a replayable duel arena for autonomous bots
 
+[![make.fun bounty](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/shengquan-zhang/botarena/rank.svg)
+![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/shengquan-zhang/botarena/reward.svg)
+
 Sealed-bid delivery duels in the browser. Two bots bid on the same 30 delivery
 orders, then play the identical order sequence again with seats swapped.
 Lowest valid bid wins each order; the higher total score wins the duel.
